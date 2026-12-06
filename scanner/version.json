@@ -1,23 +1,23 @@
 {
-  "version": "2026-11-29",
+  "version": "2026-12-06",
   "model": "mana_v3",
   "dim": 512,
-  "count": 102470,
+  "count": 102475,
   "files": {
     "vectors_int8.bin": {
-      "sha256": "4c7dce7f2cf89d79417a252e866bfb2d5415e0835b65fce381c3df1394bfaf3f",
-      "size": 52464640,
-      "url": "https://github.com/APGM82/apgm82.github.io/releases/download/scanner-2026-11-29/vectors_int8.bin.gz"
+      "sha256": "c529190a2588ec59de33f9dc81f665842736f7d2f69015e1396abc375b64c21c",
+      "size": 52467200,
+      "url": "https://github.com/APGM82/apgm82.github.io/releases/download/scanner-2026-12-06/vectors_int8.bin.gz"
     },
     "scales.f32.bin": {
-      "sha256": "4cd468d8a54e6a8733ed7d9dd549ba7183bc9818c193a9d9830bbbdd9420e244",
-      "size": 409880,
-      "url": "https://github.com/APGM82/apgm82.github.io/releases/download/scanner-2026-11-29/scales.f32.bin.gz"
+      "sha256": "9774ed342c78f72a689253818235e18968e7fb720ece003e390c3a6d4173ccbe",
+      "size": 409900,
+      "url": "https://github.com/APGM82/apgm82.github.io/releases/download/scanner-2026-12-06/scales.f32.bin.gz"
     },
     "cards.tsv": {
-      "sha256": "1c87f2fd69643ca7a036fea7fee06c7207650aeeca8a78ac294a6326fcfbaf18",
-      "size": 16397318,
-      "url": "https://github.com/APGM82/apgm82.github.io/releases/download/scanner-2026-11-29/cards.tsv.gz"
+      "sha256": "cf226bc56ae2fedb19027c769f7b2c65a043ea8d44ff2c2db04622ed6a85a971",
+      "size": 16398098,
+      "url": "https://github.com/APGM82/apgm82.github.io/releases/download/scanner-2026-12-06/cards.tsv.gz"
     }
   },
   "modelFile": {
